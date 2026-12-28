@@ -1,5 +1,7 @@
 # The River MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-theriver-market-mcp-ef2b0198/badge.svg)](https://www.tensorblock.co/mcp/servers/github-theriver-market-mcp-ef2b0198)
+
 [The River](https://app.theriver.markets) is the best place to trade and invest in tokenized equities: stock tokens from ST0x, Coinbase and Robinhood on Base and Robinhood Chain, compared in one place so each buy goes to the lowest price you may use. This is its remote [Model Context Protocol](https://modelcontextprotocol.io) server. An agent can read prices, holdings, history and P&L, and build market trades, limit orders and recurring buys that the user signs in their own wallet.
 
 It answers questions an agent cannot easily answer elsewhere:
